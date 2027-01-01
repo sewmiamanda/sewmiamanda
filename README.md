@@ -1,5 +1,4 @@
-<img width="1310" height="1020" alt="image" src="https://github.com/user-attachments/assets/c3deaef3-9ce1-4926-b061-dc69f0839244" />
-
+![Sewmi Amanda Banner](./sewmi-banner.svg)
 
 <!--
 **sewmiamanda/sewmiamanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
