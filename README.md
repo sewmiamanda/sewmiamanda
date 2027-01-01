@@ -1,3 +1,4 @@
+## Hi there 👋
 ![Sewmi Amanda Banner](./sewmi-banner.svg)
 
 <!--
